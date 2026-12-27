@@ -28,7 +28,7 @@ jobs:
         run: |
           mkdir -p dist
           cp index.html dist/
-          cp -r css js assets public dist/
+          cp -r css js assets dist/
 
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
